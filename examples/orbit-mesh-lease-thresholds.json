@@ -1,0 +1,17 @@
+{
+  "repo": "orbit-mesh-lease-mesh",
+  "thresholds": {
+    "signal": 2,
+    "slack": 1,
+    "confidence": 1,
+    "drag": 5,
+    "ship": 200,
+    "watch": 103
+  },
+  "terms": [
+    "quorum health",
+    "lease drift",
+    "replica lag",
+    "membership churn"
+  ]
+}
