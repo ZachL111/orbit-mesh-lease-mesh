@@ -1,0 +1,73 @@
+{
+  "repo": "orbit-mesh-lease-mesh",
+  "language": "SQL",
+  "category": "Distributed systems",
+  "goal": "Implement an SQL distributed systems project for lease format conversion, using round-trip fixtures and lossless normalization checks.",
+  "review_model": {
+    "terms": [
+      "quorum health",
+      "lease drift",
+      "replica lag",
+      "membership churn"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "quorum health",
+      "signal": 72,
+      "slack": 33,
+      "drag": 10,
+      "confidence": 76,
+      "score": 223,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "lease drift",
+      "signal": 82,
+      "slack": 20,
+      "drag": 21,
+      "confidence": 77,
+      "score": 198,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "replica lag",
+      "signal": 81,
+      "slack": 44,
+      "drag": 16,
+      "confidence": 53,
+      "score": 211,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "membership churn",
+      "signal": 68,
+      "slack": 25,
+      "drag": 23,
+      "confidence": 72,
+      "score": 164,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "quorum health",
+      "signal": 85,
+      "slack": 44,
+      "drag": 20,
+      "confidence": 76,
+      "score": 230,
+      "lane": "ship"
+    }
+  ]
+}
