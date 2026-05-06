@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,65,88,17,11,8,154,review,distributed systems baseline scenario exercises the review path for bounded failure handling
+pressure,76,74,24,18,9,112,review,distributed systems pressure scenario exercises the review path for bounded failure handling
+surge,99,92,22,16,11,204,accept,distributed systems surge scenario keeps the local fixture within the modeled acceptance band
+degraded,72,58,31,28,8,14,review,distributed systems degraded scenario exercises the review path for bounded failure handling
+recovery,91,102,20,9,11,234,accept,distributed systems recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,73,81,22,17,9,125,review,distributed systems boundary scenario exercises the review path for bounded failure handling
